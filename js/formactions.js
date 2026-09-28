@@ -94,6 +94,40 @@ document.addEventListener('DOMContentLoaded', () => {
                     </div>
                 </div>
 
+                <!-- Destaque 3: Certificado Fundação Bradesco - Power BI --> 
+                <div class="certification-card featured-cert reveal"> 
+                    <span class="featured-cert-badge"> 
+                        <i class="fas fa-check-circle"></i> Verificado Oficial 
+                    </span> 
+                    <h3>Análise de Dados no Power BI</h3> 
+                    <span class="institution-year"> 
+                        <i class="fas fa-building-columns"></i> Fundação Bradesco | Escola Virtual • 2026 
+                    </span> 
+                    <p> 
+                        Curso autoinstrucional com carga horária de <strong>4 horas</strong>, concluído com êxito em 28/09/2026. Capacitação voltada ao desenvolvimento de competências em inteligência de negócios, tratamento de dados, criação de dashboards e modelagem de relatórios dinâmicos.
+                    </p>
+
+                    <div class="cert-auth-box"> 
+                        <span class="cert-auth-label">Código de Autenticidade Oficial:</span> 
+                        <div class="cert-auth-code"> 
+                            <code id="powerBiCode">2530C5F6-69E5-437D-ABA7-1CA2C7CE9056</code> 
+                            <button class="btn-copy-code" id="btnCopyPowerBiCode" title="Copiar código de autenticidade"> 
+                                <i class="fas fa-copy"></i> 
+                            </button> 
+                        </div> 
+                    </div> 
+
+                    <div class="cert-action-links"> 
+                        <a href="https://ev.org.br" target="_blank" rel="noopener noreferrer" class="cert-link-btn"> 
+                            <i class="fas fa-external-link-alt"></i> Validar no Portal EV 
+                        </a> 
+                        <button class="cert-link-btn" id="btnOpenPowerBiCertModal"> 
+                            <i class="fas fa-file-invoice"></i> Ver Detalhes 
+                        </button> 
+                    </div> 
+                </div>
+
+
                 <div class="certification-card reveal">
                     <h3>Desenvolvimento Web & Fundamentos</h3>
                     <span class="institution-year">
