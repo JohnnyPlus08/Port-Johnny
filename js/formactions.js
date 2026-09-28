@@ -118,7 +118,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     </div> 
 
                     <div class="cert-action-links"> 
-                        <a href="https://ev.org.br" target="_blank" rel="noopener noreferrer" class="cert-link-btn"> 
+                        <a href="https://lms.ev.org.br/mpls/Web/Lms/Student/PrintCertificateContent.aspx?uid=14172294&p=aVdKWvrLGai5xUxhmbS6tRrDLgTaYH0b" target="_blank" rel="noopener noreferrer" class="cert-link-btn"> 
                             <i class="fas fa-external-link-alt"></i> Validar no Portal EV 
                         </a> 
                         <button class="cert-link-btn" id="btnOpenPowerBiCertModal"> 
@@ -331,6 +331,51 @@ document.addEventListener('DOMContentLoaded', () => {
                 </div>
             </div>
         </div>
+
+        <!-- Modal de Visualização do Certificado Power BI / Bradesco -->
+        <div id="powerBiCertModalOverlay" class="contact-popup-overlay">
+            <div class="contact-popup-card" style="max-width: 680px; text-align: left; padding: 30px;">
+                <div class="popup-content">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; border-bottom: 1px solid var(--border-subtle); padding-bottom: 12px;">
+                        <h4 style="font-family: var(--font-heading); font-size: 1.25rem; color: #fff; display: flex; align-items: center; gap: 8px;">
+                            <i class="fas fa-chart-pie" style="color: #f2c811;"></i>
+                            Certificado Oficial Fundação Bradesco • Power BI
+                        </h4>
+                        <button id="btnClosePowerBiCertModal" style="background: none; border: none; color: var(--text-muted); font-size: 1.8rem; cursor: pointer; line-height: 1;">&times;</button>
+                    </div>
+
+                    <div style="margin-bottom: 16px; border-radius: 12px; overflow: hidden; border: 1px solid rgba(242, 200, 17, 0.35); box-shadow: 0 6px 25px rgba(0,0,0,0.6);">
+                        <img src="assets/certificado-power-bi.png" alt="Certificado Análise de Dados no Power BI - Johnny da Silva Franco de Lima" style="width: 100%; height: auto; display: block;">
+                    </div>
+
+                    <div style="background: rgba(0,0,0,0.4); border: 1px solid rgba(0, 210, 255, 0.2); border-radius: 12px; padding: 16px; margin-bottom: 16px;">
+                        <p style="font-size: 0.8rem; color: var(--color-primary); font-weight: 700; text-transform: uppercase; margin-bottom: 4px;">Fundação Bradesco | Escola Virtual</p>
+                        <h5 style="font-size: 1.05rem; color: #fff; margin-bottom: 6px;">Análise de Dados no Power BI</h5>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px; line-height: 1.5;">
+                            Certificamos que <strong>JOHNNY DA SILVA FRANCO DE LIMA</strong> concluiu o curso autoinstrucional 
+                            <strong>ANÁLISE DE DADOS NO POWER BI</strong> com carga horária de <strong>4 hora(s)</strong> em 28/09/2026.
+                        </p>
+                        <div style="font-family: monospace; font-size: 0.82rem; color: #10b981; background: rgba(16, 185, 129, 0.1); padding: 6px 10px; border-radius: 6px; border: 1px solid rgba(16, 185, 129, 0.25);">
+                            Autenticidade: 2530C5F6-69E5-437D-ABA7-1CA2C7CE9056
+                        </div>
+                    </div>
+
+                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
+                        <span style="font-size: 0.85rem; color: var(--text-muted);">
+                            <i class="fas fa-calendar-check" style="color: #10b981; margin-right: 6px;"></i> Concluído em 28 Set 2026
+                        </span>
+                        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                            <a href="assets/Certificado%20de%20Conclus%C3%A3o%20-%20Power%20BI.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary-hero" style="font-size: 0.85rem; padding: 9px 16px; text-decoration: none;">
+                                <i class="fas fa-file-pdf"></i> Abrir PDF Original
+                            </a>
+                            <a href="https://lms.ev.org.br/mpls/Web/Lms/Student/PrintCertificateContent.aspx?uid=14172294&p=aVdKWvrLGai5xUxhmbS6tRrDLgTaYH0b" target="_blank" rel="noopener noreferrer" class="btn-primary-hero" style="font-size: 0.85rem; padding: 9px 16px; text-decoration: none; background: linear-gradient(135deg, #cc092f, #e60039);">
+                                <i class="fas fa-external-link-alt"></i> Validar no Portal EV
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     `;
 
     sectionContainer.innerHTML = formactionHTML;
@@ -422,6 +467,50 @@ document.addEventListener('DOMContentLoaded', () => {
         pythonCertModalOverlay.addEventListener('click', (e) => {
             if (e.target === pythonCertModalOverlay) {
                 pythonCertModalOverlay.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        });
+    }
+
+    // Copiar código de autenticidade Power BI
+    const btnCopyPowerBiCode = document.getElementById('btnCopyPowerBiCode');
+    const powerBiCode = document.getElementById('powerBiCode');
+
+    if (btnCopyPowerBiCode && powerBiCode) {
+        btnCopyPowerBiCode.addEventListener('click', () => {
+            navigator.clipboard.writeText(powerBiCode.textContent.trim()).then(() => {
+                const originalHtml = btnCopyPowerBiCode.innerHTML;
+                btnCopyPowerBiCode.innerHTML = '<i class="fas fa-check" style="color: #10b981;"></i>';
+                setTimeout(() => {
+                    btnCopyPowerBiCode.innerHTML = originalHtml;
+                }, 2000);
+            });
+        });
+    }
+
+    // Modal de Detalhes do Certificado Power BI
+    const powerBiCertModalOverlay = document.getElementById('powerBiCertModalOverlay');
+    const btnOpenPowerBiCertModal = document.getElementById('btnOpenPowerBiCertModal');
+    const btnClosePowerBiCertModal = document.getElementById('btnClosePowerBiCertModal');
+
+    if (btnOpenPowerBiCertModal && powerBiCertModalOverlay) {
+        btnOpenPowerBiCertModal.addEventListener('click', () => {
+            powerBiCertModalOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+    }
+
+    if (btnClosePowerBiCertModal && powerBiCertModalOverlay) {
+        btnClosePowerBiCertModal.addEventListener('click', () => {
+            powerBiCertModalOverlay.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+    }
+
+    if (powerBiCertModalOverlay) {
+        powerBiCertModalOverlay.addEventListener('click', (e) => {
+            if (e.target === powerBiCertModalOverlay) {
+                powerBiCertModalOverlay.classList.remove('active');
                 document.body.style.overflow = '';
             }
         });
