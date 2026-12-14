@@ -229,6 +229,25 @@ document.addEventListener('DOMContentLoaded', () => {
                     </div>
                 </div>
 
+                <div class="formation-card featured-cert reveal">
+                    <span class="featured-cert-badge" style="background: linear-gradient(135deg, #f59e0b, #d97706);">
+                        <i class="fas fa-award"></i> Badges CPS / Fatec
+                    </span>
+                    <h3>Microcertificações & Badges Fatec</h3>
+                    <span class="institution-year">
+                        <i class="fas fa-certificate"></i> Centro Paula Souza (CPS) • Fatec
+                    </span>
+                    <p>
+                        Badges digitais oficiais emitidas pelo Centro Paula Souza (CPS) através da plataforma 
+                        <strong>badge.cps.sp.gov.br</strong>, reconhecendo competências práticas em arquitetura de código e desenvolvimento Front-End:
+                    </p>
+                    <div class="specialty-tags">
+                        <span>Design Patterns Básico</span>
+                        <span>Desenvolvedor Front-End</span>
+                        <span>Front-End Básico</span>
+                    </div>
+                </div>
+
                 <div class="formation-card reveal">
                     <span class="featured-cert-badge" style="background: linear-gradient(135deg, #10b981, #059669);">
                         <i class="fas fa-check-circle"></i> Concluído
