@@ -214,7 +214,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     </span>
                     <h3>Desenvolvimento de Software em Multiplataformas</h3>
                     <span class="institution-year">
-                        <i class="fas fa-university"></i> Fatec Luigi Papaiz • 2025 - Cursando (3° Semestre)
+                        <i class="fas fa-university"></i> Fatec Luigi Papaiz • 2025 - Cursando (5° Semestre)
                     </span>
                     <p>
                         Curso Superior de Tecnologia com ênfase em engenharia de software, desenvolvimento Web e Mobile, 

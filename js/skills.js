@@ -101,6 +101,11 @@ document.addEventListener('DOMContentLoaded', () => {
                                 <span class="skill-name">JSON</span>
                                 <span class="skill-level">Estrutura Dados</span>
                             </div>
+                            <div class="skill-card">
+                                <i class="fas fa-project-diagram"></i>
+                                <span class="skill-name">Automações em n8n</span>
+                                <span class="skill-level">Workflows & APIs</span>
+                            </div>
                         </div>
                     </div>
 
