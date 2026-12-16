@@ -239,9 +239,11 @@ document.addEventListener('DOMContentLoaded', () => {
                     </span>
                     <p>
                         Badges digitais oficiais emitidas pelo Centro Paula Souza (CPS) através da plataforma 
-                        <strong>badge.cps.sp.gov.br</strong>, reconhecendo competências práticas em arquitetura de código e desenvolvimento Front-End:
+                        <strong>badge.cps.sp.gov.br</strong>, reconhecendo competências práticas em UX, arquitetura de código, desenvolvimento Back-End e Front-End:
                     </p>
                     <div class="specialty-tags">
+                        <span>UX Básico</span>
+                        <span>Desenvolvedor Back-End</span>
                         <span>Design Patterns Básico</span>
                         <span>Desenvolvedor Front-End</span>
                         <span>Front-End Básico</span>
